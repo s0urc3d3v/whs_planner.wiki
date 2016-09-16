@@ -1,2 +1,8 @@
-WSPN has an automatically updated RSS feed page [(link)](http://waylandstudentpress.com/feed/), which is an xml file that provides the titles of recent news articles, and their summaries. This tab will parse this file using stax and display the articles in a newsfeed.
-
+* [WSPN RSS](http://waylandstudentpress.com/feed/)
+    * Format:XML
+    * Data
+        * Titles
+        * Summaries
+    * Parsing Library: java Stax
+    * Goal: Present articles in a newsfeed panel
+    
