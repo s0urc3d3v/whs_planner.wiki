@@ -1,4 +1,5 @@
 ##JSON Support with [json-simple](https://mvnrepository.com/artifact/com.googlecode.json-simple/json-simple)
+**JSON Key values can't use the @ sign as the first character.**
 * write
     * writePair(String key, String data)
     * writeObject(String key, Object data)
