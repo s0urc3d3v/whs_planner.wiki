@@ -3,6 +3,6 @@
     * Data
         * Titles
         * Summaries
-    * Parsing Library: java Stax
+    * Parsing Library: Java Stax
     * Goal: Present articles in a newsfeed panel
     
