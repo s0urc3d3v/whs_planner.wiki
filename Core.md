@@ -8,7 +8,6 @@
     * readArray(String key)
 * Other
     * dropDatabase()
-    * exportDatabase()
 
 ##Event Support
 * onStart()
