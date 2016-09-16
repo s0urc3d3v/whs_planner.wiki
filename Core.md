@@ -1,4 +1,4 @@
-JSON Support with [json-simple](https://mvnrepository.com/artifact/com.googlecode.json-simple/json-simple)
+##JSON Support with [json-simple](https://mvnrepository.com/artifact/com.googlecode.json-simple/json-simple)
 * write
     * writePair(String key, String data)
     * writeObject(String key, Object data)
@@ -8,3 +8,17 @@ JSON Support with [json-simple](https://mvnrepository.com/artifact/com.googlecod
 * Other
     * dropDatabase()
     * exportDatabase()
+
+##Event Support
+* onStart()
+* onPanelChange()
+* onTimeChange(long start, long end) (format: 2000 = 20:00)
+* onClose()
+* onNewItem()
+* onDeletion()
+
+##Other
+* Autosave
+
+
+
