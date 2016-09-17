@@ -17,6 +17,9 @@
 * onNewItem()
 * onDeletion()
 
+##RSS Reader
+* getRssFeed() //Note this requires that you write the URL object to the JSON file with key "feedurl"
+
 ##Error handler
 
 ##Other
