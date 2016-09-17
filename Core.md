@@ -17,6 +17,8 @@
 * onNewItem()
 * onDeletion()
 
+##Error handler
+
 ##Other
 * Autosave
 
