@@ -20,6 +20,7 @@
     jsonapi.writeArray("key / identifier", data);
 
     //Save everything and be able to load a new file with the same JSON object
+    //This must be done will all loaded files because they are overwritten on load
     jsonapi.unloadFile();
 ```
 
