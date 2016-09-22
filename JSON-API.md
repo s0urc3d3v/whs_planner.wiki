@@ -1,4 +1,3 @@
-# JSON API
 **Example:**
 
 ```java
