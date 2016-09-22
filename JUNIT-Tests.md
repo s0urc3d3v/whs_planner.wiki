@@ -8,12 +8,13 @@
 
 -----
 ##Example
-```
+```java
 public class myTestClass extends TestCase {
-public void testMyAddMethod(){
-    int x = 5;
-    int y = 5;
-    add(x,y)
-    assertEquals(add(5,5), 10) //Optional
+    public void testMyAddMethod() {
+        int x = 5;
+        int y = 5;
+        add(x,y)
+        assertEquals(add(5,5), 10) //Optional
+    }
 }
-}
+```
