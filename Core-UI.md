@@ -14,7 +14,7 @@
     * Divider Color: #BDBDBD - Light Gray
 
 *Icon
-I literally made these in 2 minutes using something I found online and they're already 10x better than the old one.
-![Shadow](https://i.imgur.com/HBBfiK8.png)
-![Score](https://i.imgur.com/9G0GyRF.png)
+    *I literally made these in 2 minutes using something I found online and they're already 10x better than the old one.
+    *![Shadow](https://i.imgur.com/HBBfiK8.png)
+    *![Score](https://i.imgur.com/9G0GyRF.png)
 
