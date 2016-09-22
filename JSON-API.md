@@ -1,18 +1,37 @@
 # JSON API
+**Example:**
 
-## Usage
-JSON jsonApi = new JSON();
+```java
+    JSON jsonapi = new JSON();
+    jsonapi.loadFile("RelativeFilePathInAString");
 
-### Methods
-* writePair()
-* writeArray()
-* updateFile()
-* readObject()
-* readArray()
-* readPair()
+    //How to get the whole table as a HashMap of Objects
+    HashMap<Object, Object> objects = jsonapi.dropJsonDb();
 
-## Notes
-* Call updateFile() after calling a write*() method
-* Do not store a key that starts with the @ sign
-* When you call a read*() you will need to cast to the type[] stored as it is stored as an Object[]
+    //How to get a single object
+    Object value = jsonapi.readPair("Key / Identifier");
+
+    //CAUTION: Identifiers and Keys may not start with the @ sign as it is used to denote arrays.
+    //Writing a pair to the file
+    jsonapi.writePair("key / identifier", "dataStoredAsString");
+
+    //Writing an array to the file
+    Object[] data = new Object[] {"Stuffs", "More things", 123};
+    jsonapi.writeArray("key / identifier", data);
+
+    //Save everything and be able to load a new file with the same JSON object
+    jsonapi.unloadFile();
+```
+
+**Methods**
+* loading and unloading
+    * loadFile(String filePath) -> Returns a boolean if successful
+    * unloadFile()
+* write
+    * writePair(String key, String data)
+    * writeObject(String key, Object data)
+* read
+    * readPair(String key)
+    * dropJsonDb()
+
 
