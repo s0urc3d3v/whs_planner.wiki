@@ -14,8 +14,10 @@
     * Divider Color: #BDBDBD - Light Gray
 
 * Icon:
-    * I literally made these in 2 minutes using something I found online and they're already 10x better than the old one.  
+    * I literally made these in 2 minutes using something I found online. The square one is more savage because it's literally the old one but better.  
 
-![Shadow](https://i.imgur.com/HBBfiK8.png)
-![Score](https://i.imgur.com/9G0GyRF.png)
+![Shadow](https://i.imgur.com/DVJZLlp.png)
+![Score](https://i.imgur.com/5DccPnD.png)
+![Square-shadow](https://i.imgur.com/SJ2H2Ia.png)
+
 
