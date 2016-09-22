@@ -1,6 +1,6 @@
 # Core Todo list
-##[JSON support](https://mvnrepository.com/artifact/com.googlecode.json-simple/json-simple)
-**Finished - Just need testing**
+##[JSON support](https://mvnrepository.com/artifact/com.googlecode.json-simple/json-simple) 
+- Finished, Just need testing
 
 ##Event Support
 * onStart()
