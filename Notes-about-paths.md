@@ -1,6 +1,6 @@
-Instead of using "/" or "\" use `File.pathSeparator` in your strings to avoid unintended fileNotFoundFoundExeceptions 
+Instead of using "/" or "\" use `File.separator` in your strings to avoid unintended fileNotFoundFoundExeceptions 
 
 #Resources
 ```
-"src" + File.pathSeparator + "main" + File.pathSeparator + "resources" + File.pathSeparator
+"src" + File.separator + "main" + File.separator + "resources" + File.separator
 ```
