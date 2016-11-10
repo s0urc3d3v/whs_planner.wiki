@@ -28,7 +28,10 @@ Work **should not** be done on the stable branch.  Instead you should make a new
 3. In intellij select "VCS" -> "Git" -> "branches" and select your new branch from under "remote" and then select checkout.
 4. You are now ready to code.
 # conflicts
-
+* Conflicts occur when files exist in two places (2 branches being merged, remote and local files) that contain differences that can not coexist.  
+## What to do in the event of a conflict
+1. If you know that you want the version you have locally then accept that code
+2. If you want parts of each select 'merger' and resolve the conflicts manually (note: You must resolve ALL differences before applying)
 # What to push
 
 ## Push
