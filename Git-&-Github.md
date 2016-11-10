@@ -40,6 +40,7 @@ Work **should not** be done on the stable branch.  Instead you should make a new
 ## What to do in the event of a conflict
 1. If you know that you want the version you have locally then accept that code
 2. If you want parts of each select 'merger' and resolve the conflicts manually (note: You must resolve ALL differences before applying)
+
 # What to push
 
 ## Push
