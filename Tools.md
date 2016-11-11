@@ -1,0 +1,1 @@
+[JSON formatter plugin for intellij](http://plugins.jetbrains.com/plugin/?id=3964)
