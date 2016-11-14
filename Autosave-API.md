@@ -5,7 +5,7 @@
 3. call AutoSaveObj.start(int interval) //(int interval) -> How frequantly to save
 
 # Example
-java`
+java```
 public class ThingThatNeedsToSave extends AutoSave(){
     @override
     public void save() {
@@ -15,4 +15,4 @@ public class ThingThatNeedsToSave extends AutoSave(){
     //Code
     start(200); //This STARTS the autosave and will run whatever you have in your overriden save() every 200  seconds.  The time can be whatever you want.
     }
-`
+```
