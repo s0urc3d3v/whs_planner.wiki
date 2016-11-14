@@ -1,15 +1,18 @@
 #Autosave API
-To implement autosave to your code segment you must first extend the `AutoSave` class and override the `save()` method with the save functionality that you want. 
------
-#Example
-```java
-class exampleClassThatNeedsToHaveAutosave extends AutoSave { //Extend autosave in your class header
-    public exampleClassThatNeedsToHaveAutosave(long tickRate){
-        super(tickRate);
+
+1. Extend Core/AutoSave
+2. override save()
+3. call AutoSaveObj.start(int interval) //(int interval) -> How frequantly to save
+
+# Example
+java`
+public class ThingThatNeedsToSave extends AutoSave(){
+    @override
+    public void save() {
+        //Your save code goes here!  Call the JSON API, etc
     }
-    @Override
-    public void save(){
-        IO.yourSaveMethod() //Your save code goes here     
+    public void myMethod(){
+    //Code
+    start(200); //This STARTS the autosave and will run whatever you have in your overriden save() every 200  seconds.  The time can be whatever you want.
     }
-}
-```
+`
