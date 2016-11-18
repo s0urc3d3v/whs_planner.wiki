@@ -10,6 +10,7 @@
     //How to get a single object
     Object value = jsonapi.readPair("Key / Identifier");
 
+    //CAUTION: New change in the write methods make them append to a previous JSON file, not overwrite for now.
     //CAUTION: Identifiers and Keys may not start with the @ sign as it is used to denote arrays.
     //Writing a pair to the file
     jsonapi.writePair("key / identifier", "dataStoredAsString");
