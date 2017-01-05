@@ -1,5 +1,7 @@
 #Welcome to the wiki!
 
+_###NOTE: Wiki is currently deprecated_
+
 ##Developer?
 Looking for some documentation?
 
