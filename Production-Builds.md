@@ -1,0 +1,1 @@
+To build builds copy the /runconfiguration directory into your .idea folder and then run the proper config to build a proper, packaged production build.
